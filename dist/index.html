@@ -2,9 +2,9 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#dce6e6;color:#203332;font:14px system-ui}canvas{display:block;position:fixed;inset:0;cursor:grab}header,nav,footer,#info{position:fixed;z-index:1}header{left:4%;top:5%;pointer-events:none}h1{font:normal clamp(30px,4vw,65px) Georgia;margin:8px 0}small{letter-spacing:3px;font-size:11px;font-weight:bold}nav,footer{display:flex;background:#fffdf5ed;padding:5px;border-radius:12px;box-shadow:0 3px 18px #10231e26}nav{right:4%;top:5%}a,button{font:600 14px system-ui;cursor:pointer;color:inherit;border:0;background:none;text-decoration:none;padding:11px 15px;border-radius:8px;white-space:nowrap}button:hover,a:hover{background:#ddd9c9}.on,a.walk{background:#1c413b;color:white}footer{bottom:8%;left:50%;transform:translateX(-50%)}#info{bottom:2%;width:100%;text-align:center;color:white;text-shadow:0 1px 4px black;font-size:11px}#status{display:inline-block;background:#fcfaf0dc;padding:6px 10px;border-radius:6px;font-size:12px}header{filter:drop-shadow(0 0 7px #ffffffaa)}@media(max-width:800px){nav{top:140px;left:4%;right:auto}button,a{font-size:12px;padding:10px}header{top:18px}footer{bottom:10%}#info{font-size:10px}}
 </style>
-<header><small>YORK &nbsp; / &nbsp; 03</small><h1>Clifford’s Tower</h1><span id="status">3D 모델을 불러오는 중…</span></header>
+<header><small>YORK &nbsp; / &nbsp; 04</small><h1>Clifford’s Tower</h1><span id="status">3D 모델을 불러오는 중…</span></header>
 <nav><button class="on">GLB 원본</button><button>Blender 미리보기</button><a id="dl" download href="York_MVP_v03.glb">원본 ↓</a></nav>
-<footer><button class="on">외부</button><button>내부</button><button>지붕</button><button>도시</button><a class="walk" href="walk.html">직접 걷기 ↗</a></footer>
+<footer><button class="on">외부</button><button>내부</button><button>지붕</button><button>도시</button><a class="walk" href="walk.html">역사 탐험 ↗</a></footer>
 <div id="info">드래그 회전 · 스크롤 또는 두 손가락 확대 · 우클릭 드래그 이동<br>© OpenStreetMap contributors · ODbL &nbsp; / &nbsp; © Environment Agency 2022 · OGL</div>
 <script type="importmap">{"imports":{"three":"./three.module.js"}}</script>
-<script type="module" src="./viewer.js"></script></html>
+<script src="./sky.js"></script><script type="module" src="./viewer.js"></script></html>
